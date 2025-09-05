@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div>
+        
+            Kérem a nevedet:<input type="text" id="nev"></input> <br>
+            Kérem a településed:<input type="text" id="telepul"> </input> <br>
+            Kérem a irányítószámod:<input type="text" id="iranyit"> </input> <br>
+            Kérem a közterület jellegedet:<input type="text" id="kozt"> </input> <br>
+            Kérem a közterület házszámod:<input type="text" id="hazsz"> </input> <br>
+   <button onclick="beolvas()">Beolvasás</button></div>
+
+</body>
+
+<script>
+    function beolvas(){
+        let nev =document.getElementById('nev').value
+        let telepul = document.getElementById('telepul').value
+        let iranyit= document.getElementById('iranyit').value
+        let kozt =document.getElementById('kozt').value
+        let hazsz =document.getElementById('hazsz').value
+
+        console.log(nev)
+        console.log(telepul)
+        console.log(iranyit)
+        console.log(kozt)
+        console.log(hazsz)
+    }
+</script>
+</html>
